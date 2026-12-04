@@ -1,2 +1,2 @@
 # Cplusplus-Journey
-My path to being a game dev and a C++ enthusiastic
+My path to being a game dev and a C++ enthusiast
